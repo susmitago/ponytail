@@ -103,7 +103,7 @@ Two things the chart does not show: in a blind comparison, Ponytail 5's replies 
 
 You ask for a date picker. Without Ponytail, the agent installs a date picker library or builds a whole calendar by hand: 335 lines. Ponytail 5 first looks at what is already there: the repo has an `Input` component, and every browser has a date picker. It puts the two together. 10 lines.
 
-More survivors in [examples/](examples/).
+Compare [debouncing](examples/debounce.md), [rate limiting](examples/rate-limit.md) and [email validation](examples/email-validation.md) in the [example collection](examples/README.md).
 
 ## The review, rebuilt
 
